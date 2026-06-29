@@ -1,6 +1,6 @@
 ## Hola, soy Lautaro
 
-Estudiante de **Desarrollo de Software (UADE)** orientado a **Data / Analytics Engineering**.
+Estudiante de **Desarrollo de Software (UADE)** orientado a **Data / Analytics Engineering y Backend**.
 
 Diseñé y construí en solitario un sistema de **Business Intelligence end-to-end hoy en producción**: ingesta automatizada desde un ERP, transformación con **dbt** sobre **BigQuery**, infraestructura como código con **Terraform** y CI/CD con **GitHub Actions**.
 
